@@ -1,0 +1,31 @@
+name: healthwise
+description: HealthWise – Digital Health Literacy Support System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management (lightweight, beginner-friendly)
+  provider: ^6.1.2
+
+  # Charts for Health Trends screen
+  fl_chart: ^1.1.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # Add your own assets here later e.g.:
+  # assets:
+  #   - assets/images/
